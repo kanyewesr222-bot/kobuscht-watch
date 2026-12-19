@@ -1,0 +1,40 @@
+# Copy to config.toml next to kobusch_watch.py. Every key is optional (defaults in the script).
+
+tracker_url = "https://summit.day/@jost"
+poll_minutes = 10              # tracker only sends ~1 fix per hour; 10 min is plenty
+
+# Phone push: install the "ntfy" app, subscribe to this topic. Anyone who knows the
+# topic name can read it, so make it unguessable.
+ntfy_topic = "kobusch-CHANGE-ME-7f3k9q"
+ntfy_server = "https://ntfy.sh"
+
+# Optional: Discord channel webhook URL (Server Settings > Integrations > Webhooks)
+discord_webhook = ""
+
+expedition_start = "2026-12-22"   # altitude checkpoints only count from this date (Nepal time)
+
+stationary_hours = 3.0
+moving_hours = 6.0
+gap_hours = 3.0
+move_alt_delta_m = 60
+speed_counts_as_moving = false
+night_start_hour = 19
+night_end_hour = 6
+rapid_descent_m = 300
+rapid_descent_window_h = 2.0
+rapid_descent_min_alt_m = 6000
+battery_low_pct = 20
+
+# [altitude_m, label] - edit freely
+checkpoints = [
+  [5500, "Advanced Base Camp (~5,500 m)"],
+  [5700, "Camp 1 below the Lho La (~5,700 m)"],
+  [6500, "6,500 m on the West Ridge"],
+  [7000, "7,000 m"],
+  [7366, "his 2021/22 high point (7,366 m)"],
+  [7500, "old winter West Ridge record (7,500 m, 1984)"],
+  [7537, "his own record from 2024/25 (7,537 m)"],
+  [8000, "8,000 m"],
+  [8500, "8,500 m"],
+  [8800, "summit zone (8,800 m+)"],
+]
