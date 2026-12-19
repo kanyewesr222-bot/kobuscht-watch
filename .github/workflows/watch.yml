@@ -15,6 +15,9 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kobusch-watch
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
